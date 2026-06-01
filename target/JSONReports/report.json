@@ -1,0 +1,135 @@
+[ {
+  "line" : 1,
+  "elements" : [ {
+    "start_timestamp" : "2023-06-09T09:12:26.812Z",
+    "line" : 3,
+    "name" : "Validate google search is working",
+    "description" : "",
+    "id" : "feature-to-test-google-search-functionality;validate-google-search-is-working",
+    "type" : "scenario",
+    "keyword" : "Scenario",
+    "steps" : [ {
+      "result" : {
+        "duration" : 3092291500,
+        "status" : "passed"
+      },
+      "line" : 4,
+      "name" : "browser is open",
+      "match" : {
+        "location" : "StepDefination.GoogleSearchSteps.browser_is_open()"
+      },
+      "keyword" : "Given "
+    }, {
+      "result" : {
+        "duration" : 2035553900,
+        "status" : "passed"
+      },
+      "line" : 5,
+      "name" : "user is on google search page",
+      "match" : {
+        "location" : "StepDefination.GoogleSearchSteps.user_is_on_google_search_page()"
+      },
+      "keyword" : "And "
+    }, {
+      "result" : {
+        "duration" : 218018700,
+        "status" : "passed"
+      },
+      "line" : 6,
+      "name" : "user enters a text in search box",
+      "match" : {
+        "location" : "StepDefination.GoogleSearchSteps.user_enters_a_text_in_search_box()"
+      },
+      "keyword" : "When "
+    }, {
+      "result" : {
+        "duration" : 296020600,
+        "status" : "passed"
+      },
+      "line" : 7,
+      "name" : "hits enter",
+      "match" : {
+        "location" : "StepDefination.GoogleSearchSteps.hits_enter()"
+      },
+      "keyword" : "And "
+    }, {
+      "result" : {
+        "duration" : 5367092600,
+        "status" : "passed"
+      },
+      "line" : 8,
+      "name" : "user is navigated to search results",
+      "match" : {
+        "location" : "StepDefination.GoogleSearchSteps.user_is_navigated_to_search_results()"
+      },
+      "keyword" : "Then "
+    } ]
+  } ],
+  "name" : "feature to test google search functionality",
+  "description" : "",
+  "id" : "feature-to-test-google-search-functionality",
+  "keyword" : "Feature",
+  "uri" : "file:src/test/resources/Features/GoogleSearch.feature",
+  "tags" : [ ]
+}, {
+  "line" : 4,
+  "elements" : [ {
+    "start_timestamp" : "2023-06-09T09:12:37.876Z",
+    "line" : 6,
+    "name" : "Check login successful with valid credentials",
+    "description" : "",
+    "id" : "feature-to-test-login-functionality;check-login-successful-with-valid-credentials",
+    "type" : "scenario",
+    "keyword" : "Scenario",
+    "steps" : [ {
+      "result" : {
+        "duration" : 999800,
+        "status" : "passed"
+      },
+      "line" : 7,
+      "name" : "user is login page",
+      "match" : {
+        "location" : "StepDefination.LoginSteps.user_is_login_page()"
+      },
+      "keyword" : "Given "
+    }, {
+      "result" : {
+        "duration" : 1000800,
+        "status" : "passed"
+      },
+      "line" : 8,
+      "name" : "user enters username and password",
+      "match" : {
+        "location" : "StepDefination.LoginSteps.user_enters_username_and_password()"
+      },
+      "keyword" : "When "
+    }, {
+      "result" : {
+        "status" : "passed"
+      },
+      "line" : 9,
+      "name" : "clicks on login button",
+      "match" : {
+        "location" : "StepDefination.LoginSteps.clicks_on_login_button()"
+      },
+      "keyword" : "And "
+    }, {
+      "result" : {
+        "duration" : 1000600,
+        "status" : "passed"
+      },
+      "line" : 10,
+      "name" : "user is navigated to the home page",
+      "match" : {
+        "location" : "StepDefination.LoginSteps.user_is_navigated_to_the_home_page()"
+      },
+      "keyword" : "Then "
+    } ]
+  } ],
+  "name" : "feature to test login functionality",
+  "description" : "",
+  "id" : "feature-to-test-login-functionality",
+  "keyword" : "Feature",
+  "uri" : "file:src/test/resources/Features/login.feature",
+  "tags" : [ ]
+} ]
